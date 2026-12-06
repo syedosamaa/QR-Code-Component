@@ -12,7 +12,7 @@ development skills.
 ## Project Links
 
 -   **GitHub Repository:** [ https://github.com/syedosamaa/QR-Code-Component.git ]
--   **Live Demo:** [View the live project]
+-   **Live Demo:** [ https://syedosamaa.github.io/QR-Code-Component/ ]
 
 
 ## Features
